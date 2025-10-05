@@ -5,8 +5,8 @@ Ferrix - [мой](https://github.com/mskrasnov) pet-проект. Это про�
 ## Содержание
 
 - Сравнительная характеристика Ferrix и Hardinfo (на этой странице)
-- [Список функций Ferrix](./Functions.md)
-- [Инструкция по использованию Ferrix](./Usage.md)
+- [Список функций Ferrix](https://github.com/mskrasnov/Ferrix/wiki/Functions)
+- [Инструкция по использованию Ferrix](https://github.com/mskrasnov/Ferrix/wiki/Usage)
 
 ## Сравнительная характеристика Ferrix и Hardinfo
 
