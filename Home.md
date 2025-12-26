@@ -1,56 +1,56 @@
 # FSM - Швейцарский нож для диагностики Linux
 
-FSM (Ferrix System Monitor) - [мой](https://github.com/mskrasnov/) pet-проект. Это free/libre программа для получения информации о программном и аппаратном обеспечении компьютера, работающего под управлением операционной системы Linux. Считайте её неким урезанным аналогом Hardinfo, но реализованным с применением иного стека технологий.
+FSM (Ferrix System Monitor) - [my](https://github.com/mskrasnov/) pet-project. It's a free/libre program for gathering information about the software and hardware of computers running the Linux OS. Consider is a somewhat stripped-down alternative to Hardinfo, but implemented with a different technology stack.
 
-В грядущей версии `v0.4.0` планируется добавить:
+The upcoming `v0.4.0` version plans to add:
 
-- [X] Графики использования ОЗУ, подкачки и использования процессора;
-- [ ] Информация о смонтированных файловых системах;
-- [ ] Информация о рабочем окружении;
-- [ ] Больше информации из DMI системы;
+- [X] RAM, swap usage and CPU utilization charts;
+- [ ] Information about mounted filesystems;
+- [ ] Information about desktop environment;
+- [ ] More DMI system information;
 
 ![](screens/screen1.png)
 
-## Сравнительная характеристика Ferrix и Hardinfo
+## Comparative Analyzis of FSM and Hardinfo
 
-### Стек технологий
+### Technology stack
 
-| Критерий              | Ferrix                  | Hardinfo   |
+| Criterion             | FSM                     | Hardinfo   |
 |----------------------:|-------------------------|------------|
-| Язык программирования | Rust                    | C          |
-| GUI-фреймворк         | [iced](https://iced.rs) | GTK (2, 3) |
-| Интернационализация   | fluent                  | gettext    |
-| Поддержка `systemd`   | Отображение списка сервисов systemd | Отображение списка загрузок ОС |
-| Внешние зависимости   | Старается минимизировать число внешних зависимостей, активное использование статический линковки | Есть некоторое число внешних зависимостей (для чтения данных DMI, EDID, например), активное использование динамической линковки |
+| Programming language  | Rust                    | C          |
+| GUI Framework         | [iced](https://iced.rs) | GTK (2, 3) |
+| Internationalization  | fluent                  | gettext    |
+| `systemd` support     | Display of systemd services list | Display of OS boot list |
+| External dependencies | Aims to minimize external dependencies, active use of static linking | Has some external dependencies (for reading DMI, EDID data, etc.), active use of dynamic linking |
 
-### Функционал
+### Functionality
 
-**Оборудование:**
+**Hardware:**
 
-| Функция          | FSM    | Hardinfo |
-|-----------------:|--------|----------|
-| Процессоры       | +      | +        |
-| ОЗУ              | +      | +[^1]    |
-| Накопители       | - [^2]  | +        |
-| PCI-устройства   | - [^3]  | +        |
-| USB-устройства   | -[^4]  | +        |
-| Принтеры         | -      | +        |
-| АКБ ноутбука     | +      | +[^5]    |
-| Сенсоры          | -[^6]  | +        |
-| DMI-таблицы      | +[^7]  | +[^8]    |
-| Данные из EDID   | +      | +        |
-| Сеть             | -[^9]  | +        |
-| Звук             | -[^10] | +        |
-| Видео            | -[^11] | +        |
-| Устройства ввода | -[^12] | +        |
-|------------------|--------|----------|
-| **Итого:**       | 5      | **11**   |
+| Function       | FSM    | Hardinfo |
+|---------------:|--------|----------|
+| Processors     | +      | +        |
+| RAM            | +      | +[^1]    |
+| Storage        | - [^2]  | +        |
+| PCI Devices    | - [^3]  | +        |
+| USB Devices    | -[^4]  | +        |
+| Printers       | -      | +        |
+| Laptop battery | +      | +[^5]    |
+| Sensors        | -[^6]  | +        |
+| DMI Tables     | +[^7]  | +[^8]    |
+| EDID Data      | +      | +        |
+| Network        | -[^9]  | +        |
+| Audio          | -[^10] | +        |
+| Video          | -[^11] | +        |
+| Input Devices  | -[^12] | +        |
+|----------------|--------|----------|
+| **Total:**     | 5      | **11**   |
 
-Помимо отображения "сухих" данных, в FSM есть также отдельная вкладка "Системный монитор" с отображением графиков использования процессора (отдельно по каждому его ядру), оперативной памяти и подкачке (отдельно по каждому файлу/разделу подкачки). В Hardinfo есть что-то подобное, но на моей системе эти графики работают некорректно. Кроме того, в FSM они просто красивее.
+In addition to displaying "dry" data, FSM also has a separate "System Monitor" page showing CPU usage charts (separately for each CPU Core), RAM usage, and swap usage (separately for each swap file or partition). Harindfo has something similar, but on my system these charts don't work correctly. Moreover, in FSM they looks better.
 
 ![](screens/sysmon.png)
 
-**Программное обеспечение:**
+**Software:**
 
 | Функция | FSM    | Hardinfo |
 |--------:|--------|----------|
