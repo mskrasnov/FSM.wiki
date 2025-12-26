@@ -31,8 +31,8 @@ FSM (Ferrix System Monitor) - [мой](https://github.com/mskrasnov/) pet-про
 |-----------------:|--------|----------|
 | Процессоры       | +      | +        |
 | ОЗУ              | +      | +[^1]    |
-| Накопители       | -[^2]  | +        |
-| PCI-устройства   | -[^3]  | +        |
+| Накопители       | - [^2]  | +        |
+| PCI-устройства   | - [^3]  | +        |
 | USB-устройства   | -[^4]  | +        |
 | Принтеры         | -      | +        |
 | АКБ ноутбука     | +      | +[^5]    |
@@ -44,31 +44,6 @@ FSM (Ferrix System Monitor) - [мой](https://github.com/mskrasnov/) pet-про
 | Видео            | -[^11] | +        |
 | Устройства ввода | -[^12] | +        |
 | **Итого:**       | 5      | **11**   |
-
-
-[^1]: Некоторые данные отображает некорректно, да и в целом интерфейс просмотра информации об ОЗУ крайне ужасен и неудобен.
-
-[^2]: см. issue [#7](https://github.com/mskrasnov/FSM/issues/7)
-
-[^3]: см. issue [#8](https://github.com/mskrasnov/FSM/issues/8)
-
-[^4]: см. issue [#9](https://github.com/mskrasnov/FSM/issues/9)
-
-[^5]: Некоторые данные отображает некорректно.
-
-[^6]: см. issue [#11](https://github.com/mskrasnov/FSM/issues/11)
-
-[^7]: Не все данные отображаются в GUI, см. issue [#1](https://github.com/mskrasnov/FSM/issues/1).
-
-[^8]: Отображаются далеко не все данные.
-
-[^9]: см. issue [#18](https://github.com/mskrasnov/FSM/issues/18)
-
-[^10]: см. issue [#19](https://github.com/mskrasnov/FSM/issues/19)
-
-[^11]: см. issue [#20](https://github.com/mskrasnov/FSM/issues/20)
-
-[^12]: см. issue [#21](https://github.com/mskrasnov/FSM/issues/21)
 
 Помимо отображения "сухих" данных, в FSM есть также отдельная вкладка "Системный монитор" с отображением графиков использования процессора (отдельно по каждому его ядру), оперативной памяти и подкачке (отдельно по каждому файлу/разделу подкачки). В Hardinfo есть что-то подобное, но на моей системе эти графики работают некорректно. Кроме того, в FSM они просто красивее.
 
@@ -99,3 +74,31 @@ FSM (Ferrix System Monitor) - [мой](https://github.com/mskrasnov/) pet-про
 |--------:|--------|----------|
 | Тестирование процессора и ОЗУ с помощью `sysbench` | - (думаю над добавлением поддержки, но обещать не могу) | + |
 | Всё остальное | - (нет и не планируется) | + |
+
+---
+
+### Примечания
+
+[^1]: Некоторые данные отображает некорректно, да и в целом интерфейс просмотра информации об ОЗУ крайне ужасен и неудобен.
+
+[^2]: см. issue [#7](https://github.com/mskrasnov/FSM/issues/7)
+
+[^3]: см. issue [#8](https://github.com/mskrasnov/FSM/issues/8)
+
+[^4]: см. issue [#9](https://github.com/mskrasnov/FSM/issues/9)
+
+[^5]: Некоторые данные отображает некорректно.
+
+[^6]: см. issue [#11](https://github.com/mskrasnov/FSM/issues/11)
+
+[^7]: Не все данные отображаются в GUI, см. issue [#1](https://github.com/mskrasnov/FSM/issues/1).
+
+[^8]: Отображаются далеко не все данные.
+
+[^9]: см. issue [#18](https://github.com/mskrasnov/FSM/issues/18)
+
+[^10]: см. issue [#19](https://github.com/mskrasnov/FSM/issues/19)
+
+[^11]: см. issue [#20](https://github.com/mskrasnov/FSM/issues/20)
+
+[^12]: см. issue [#21](https://github.com/mskrasnov/FSM/issues/21)
