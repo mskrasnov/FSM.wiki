@@ -1,4 +1,4 @@
-# FSM - Швейцарский нож для диагностики Linux
+# FSM - The Swiss Knife for Linux Diagnostics
 
 FSM (Ferrix System Monitor) - [my](https://github.com/mskrasnov/) pet-project. It's a free/libre program for gathering information about the software and hardware of computers running the Linux OS. Consider is a somewhat stripped-down alternative to Hardinfo, but implemented with a different technology stack.
 
